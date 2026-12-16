@@ -1,22 +1,22 @@
 import { FaUser } from "react-icons/fa";
 import { FaCaretDown } from "react-icons/fa";
-
+import {Link} from "react-router-dom"
 const navData = [
     {
         name: "Home",
-        path: "#"
+        path: "/"
     },
     {
-        name: "About",
-        path: "#"
+        name: "Blog",
+        path: "/blog"
     },
     {
-        name: "Contact",
-        path: "#"
+        name: "Login",
+        path: "/login"
     },
     {
         name: "Categories",
-        path: "#"
+        path: "/categories"
     }
 ]
 
@@ -43,7 +43,7 @@ const Navbar = ({popup}) => {
                     <ul className='flex gap-12 text-black text-xl font-semibold py-3 px-4'>
                         {navData.map((item, index) => (
                             <li key={index} className={`relative ${item.name === "Categories" ? "group" : ""}`}>
-                                <a className="hover:text-[#e83667]" href={item.path}>
+                                <Link to={item.path} className="hover:text-[#e83667]">
                                     {item.name === "Categories" ? (
                                         <div className="flex items-center group">
                                             {item.name} <FaCaretDown className="text-2xl transition-transform duration-300 group-hover:rotate-180 translate-y-px" />
@@ -52,7 +52,7 @@ const Navbar = ({popup}) => {
                                     ) : (
                                         item.name
                                     )}
-                                </a>
+                                </Link>
                                 {item.name === "Categories" && (
                                     <ul className=" text-left absolute top-full left-0 w-48 bg-white shadow-md rounded-md py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible duration-300">
                                         {dropDownNav.map((dropItem, index) => (
