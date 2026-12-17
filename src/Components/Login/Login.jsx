@@ -62,7 +62,7 @@ const Login = () => {
                 </div>
             </div>
 
-            <div className={`${erorrToggle? "block"  :"hidden"} bg-[#FEE2E2] text-[#DC2626] border border-[#FECACA] p-3 w-[95%] rounded-full mt-5 duration-300`}>
+            <div className={`${erorrToggle ? "block" : "hidden"} bg-[#FEE2E2] text-[#DC2626] border border-[#FECACA] p-3 w-[95%] rounded-full mt-5`}>
                 Email or Password can't be empty string
             </div>
             <div className="flex justify-around gap-40 items-center w-full mt-6">
